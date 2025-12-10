@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brainy Kids - Pattern Power Challenge</title>
+    <link rel="stylesheet" href="pattern-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Print Controls -->
+    <div class="print-controls">
+        <button class="print-btn" id="printBtn">
+            <i class="fas fa-print"></i> Print Game (A4 - 300 DPI)
+        </button>
+        <div class="print-info">
+            <i class="fas fa-info-circle"></i>
+            <span>Neuroscience Pattern Game - Ages 3+</span>
+        </div>
+    </div>
+    
+    <!-- Game Container -->
+    <div class="game-container">
+        
+        <!-- PAGE 1 -->
+        <div class="page page-1">
+            <!-- Header -->
+            <div class="game-header">
+                <div class="brand-section">
+                    <div class="brand-logo">
+                        <div class="brain-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="brand-text">
+                            <h1 class="brand-title">BRAINY KIDS</h1>
+                            <p class="brand-subtitle">Neuroscience Games for Young Minds</p>
+                        </div>
+                    </div>
+                    <div class="game-tags">
+                        <span class="game-tag"><i class="fas fa-project-diagram"></i> Pattern Recognition</span>
+                        <span class="game-tag"><i class="fas fa-memory"></i> Working Memory</span>
+                        <span class="game-tag"><i class="fas fa-lightbulb"></i> Logical Thinking</span>
+                    </div>
+                </div>
+                
+                <div class="game-title-section">
+                    <h2 class="game-main-title">PATTERN POWER CHALLENGE</h2>
+                    <p class="game-description">Train your brain to recognize, predict, and create patterns!</p>
+                    <div class="age-level">
+                        <i class="fas fa-child"></i>
+                        <span>Ages 3-6 | Neuroscience Development</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Neuroscience Introduction -->
+            <div class="neuroscience-intro">
+                <div class="neuro-card">
+                    <div class="neuro-icon">
+                        <i class="fas fa-brain-circuit"></i>
+                    </div>
+                    <div class="neuro-content">
+                        <h3><i class="fas fa-star"></i> Brain Science Behind Patterns</h3>
+                        <p>Pattern recognition develops <strong>neural pathways</strong> in the brain's prefrontal cortex, improving:</p>
+                        <div class="neuro-benefits">
+                            <div class="benefit">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Logical Thinking</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Prediction Skills</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Working Memory</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- How to Play -->
+            <div class="instructions-section">
+                <h3 class="section-title"><i class="fas fa-gamepad"></i> How to Play</h3>
+                
+                <div class="instructions-grid">
+                    <div class="instruction-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Observe the Pattern</h4>
+                            <p>Look carefully at the sequence of shapes, colors, or objects.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Predict What Comes Next</h4>
+                            <p>Figure out the rule and guess the next item in the sequence.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Draw or Circle</h4>
+                            <p>Draw the missing piece or circle the correct answer.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="instruction-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>Check Your Brain Power</h4>
+                            <p>See how many patterns you can complete correctly!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Level 1: Simple Patterns -->
+            <div class="pattern-level">
+                <div class="level-header">
+                    <h3><i class="fas fa-star"></i> Level 1: Shape Patterns</h3>
+                    <div class="difficulty-badge">
+                        <span class="difficulty-label">Beginner</span>
+                        <div class="brain-dots">
+                            <span class="brain-dot"></span>
+                            <span class="brain-dot"></span>
+                            <span class="brain-dot inactive"></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="patterns-grid">
+                    <!-- Pattern 1 -->
+                    <div class="pattern-exercise">
+                        <div class="pattern-question">
+                            <h4>Pattern 1: What comes next?</h4>
+                            <div class="pattern-sequence">
+                                <div class="pattern-item circle red"></div>
+                                <div class="pattern-item square blue"></div>
+                                <div class="pattern-item circle red"></div>
+                                <div class="pattern-item square blue"></div>
+                                <div class="pattern-item circle red"></div>
+                                <div class="pattern-item answer-slot">?</div>
+                            </div>
+                        </div>
+                        <div class="answer-options">
+                            <div class="option">
+                                <input type="radio" name="pattern1" id="p1a">
+                                <label for="p1a">
+                                    <div class="option-shape circle red small"></div>
+                                    <span>Red Circle</span>
+                                </label>
+                            </div>
+                            <div class="option">
+                                <input type="radio" name="pattern1" id="p1b">
+                                <label for="p1b">
+                                    <div class="option-shape square blue small"></div>
+                                    <span>Blue Square</span>
+                                </label>
+                            </div>
+                            <div class="option">
+                                <input type="radio" name="pattern1" id="p1c">
+                                <label for="p1c">
+                                    <div class="option-shape triangle green small"></div>
+                                    <span>Green Triangle</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pattern 2 -->
+                    <div class="pattern-exercise">
+                        <div class="pattern-question">
+                            <h4>Pattern 2: Complete the sequence</h4>
+                            <div class="pattern-sequence">
+                                <div class="pattern-item triangle yellow"></div>
+                                <div class="pattern-item triangle yellow"></div>
+                                <div class="pattern-item circle pink"></div>
+                                <div class="pattern-item triangle yellow"></div>
+                                <div class="pattern-item triangle yellow"></div>
+                                <div class="pattern-item answer-slot">?</div>
+                            </div>
+                        </div>
+                        <div class="draw-answer">
+                            <p>Draw what comes next:</p>
+                            <div class="drawing-box small"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Brain Tip -->
+            <div class="brain-tip">
+                <div class="tip-bubble">
+                    <i class="fas fa-lightbulb tip-icon"></i>
+                    <div class="tip-content">
+                        <strong>Brain Tip:</strong> Look for repeating sequences. Count how many times each shape appears!
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Level 2: Color Patterns -->
+            <div class="pattern-level">
+                <div class="level-header">
+                    <h3><i class="fas fa-palette"></i> Level 2: Color Patterns</h3>
+                    <div class="difficulty-badge">
+                        <span class="difficulty-label">Intermediate</span>
+                        <div class="brain-dots">
+                            <span class="brain-dot"></span>
+                            <span class="brain-dot"></span>
+                            <span class="brain-dot"></span>
+                            <span class="brain-dot inactive"></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="patterns-grid">
+                    <!-- Pattern 3 -->
+                    <div class="pattern-exercise">
+                        <div class="pattern-question">
+                            <h4>Pattern 3: Color Sequence</h4>
+                            <div class="color-sequence">
+                                <div class="color-item red"></div>
+                                <div class="color-item blue"></div>
+                                <div class="color-item green"></div>
+                                <div class="color-item red"></div>
+                                <div class="color-item blue"></div>
+                                <div class="color-item answer-slot color">?</div>
+                            </div>
+                        </div>
+                        <div class="answer-options horizontal">
+                            <div class="color-option">
+                                <input type="radio" name="pattern3" id="p3a">
+                                <label for="p3a">
+                                    <div class="color-dot red"></div>
+                                    <span>Red</span>
+                                </label>
+                            </div>
+                            <div class="color-option">
+                                <input type="radio" name="pattern3" id="p3b">
+                                <label for="p3b">
+                                    <div class="color-dot blue"></div>
+                                    <span>Blue</span>
+                                </label>
+                            </div>
+                            <div class="color-option">
+                                <input type="radio" name="pattern3" id="p3c">
+                                <label for="p3c">
+                                    <div class="color-dot green"></div>
+                                    <span>Green</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pattern 4 -->
+                    <div class="pattern-exercise">
+                        <div class="pattern-question">
+                            <h4>Pattern 4: Growing Pattern</h4>
+                            <div class="size-sequence">
+                                <div class="size-item small red"></div>
+                                <div class="size-item medium blue"></div>
+                                <div class="size-item large green"></div>
+                                <div class="size-item small red"></div>
+                                <div class="size-item medium blue"></div>
+                                <div class="size-item answer-slot size">?</div>
+                            </div>
+                        </div>
+                        <div class="draw-answer">
+                            <p>Draw the next circle with correct size:</p>
+                            <div class="drawing-box small"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Page Footer -->
+            <div class="page-footer">
+                <div class="footer-content">
+                    <div class="neuro-symbol">
+                        <i class="fas fa-brain"></i>
+                        <span>Brain Development Activity</span>
+                    </div>
+                    <div class="page-indicator">
+                        <span>Pattern Recognition Game • Page 1 of 3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- PAGE 2 -->
+        <div class="page page-2">
+            <!-- Header -->
+            <div class="game-header">
+                <div class="brand-section">
+                    <div class="brand-logo">
+                        <div class="brain-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="brand-text">
+                            <h1 class="brand-title">BRAINY KIDS</h1>
+                            <p class="brand-subtitle">Neuroscience Games for Young Minds</p>
+                        </div>
+                    </div>
+                    <div class="game-tags">
+                        <span class="game-tag"><i class="fas fa-chess"></i> Strategy Thinking</span>
+                        <span class="game-tag"><i class="fas fa-chart-line"></i> Sequence Learning</span>
+                        <span class="game-tag"><i class="fas fa-puzzle-piece"></i> Problem Solving</span>
+                    </div>
+                </div>
+                
+                <div class="game-title-section">
+                    <h2 class="game-main-title">ADVANCED PATTERN CHALLENGES</h2>
+                    <p class="game-description">Level up your brain power with more complex patterns!</p>
+                </div>
+            </div>
+            
+            <!-- Level 3: Object Patterns -->
+            <div class="pattern-level advanced">
+                <div class="level-header">
+                    <h3><i class="fas fa-shapes"></i> Level 3: Object Patterns</h3>
+                    <div class="difficulty-badge">
+                        <span class="difficulty-label">Advanced</span>
+                        <div class="brain-dots">
+                            <span class="brain-dot"></span>
+                            <span class="brain-dot"></span>
+                            <span class="brain-dot"></span>
+                            <span class="brain-dot"></span>
+                            <span class="brain-dot inactive"></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Object Pattern Grid -->
+                <div class="object-patterns">
+                    <!-- Pattern 5 -->
+                    <div class="object-pattern">
+                        <div class="pattern-header">
+                            <h4>Pattern 5: Animal Sequence</h4>
+                            <span class="pattern-hint"><i class="fas fa-search"></i> Look at positions</span>
+                        </div>
+                        <div class="object-sequence">
+                            <div class="object-item">
+                                <i class="fas fa-cat animal-icon"></i>
+                            </div>
+                            <div class="object-item">
+                                <i class="fas fa-dog animal-icon"></i>
+                            </div>
+                            <div class="object-item">
+                                <i class="fas fa-cat animal-icon"></i>
+                            </div>
+                            <div class="object-item">
+                                <i class="fas fa-dog animal-icon"></i>
+                            </div>
+                            <div class="object-item">
+                                <i class="fas fa-cat animal-icon"></i>
+                            </div>
+                            <div class="object-item answer-slot object">
+                                <i class="fas fa-question"></i>
+                            </div>
+                        </div>
+                        <div class="object-options">
+                            <div class="object-option">
+                                <input type="radio" name="pattern5" id="p5a">
+                                <label for="p5a">
+                                    <i class="fas fa-cat"></i>
+                                    <span>Cat</span>
+                                </label>
+                            </div>
+                            <div class="object-option">
+                                <input type="radio" name="pattern5" id="p5b">
+                                <label for="p5b">
+                                    <i class="fas fa-dog"></i>
+                                    <span>Dog</span>
+                                </label>
+                            </div>
+                            <div class="object-option">
+                                <input type="radio" name="pattern5" id="p5c">
+                                <label for="p5c">
+                                    <i class="fas fa-fish"></i>
+                                    <span>Fish</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pattern 6 -->
+                    <div class="object-pattern">
+                        <div class="pattern-header">
+                            <h4>Pattern 6: Fruit Pattern</h4>
+                            <span class="pattern-hint"><i class="fas fa-lightbulb"></i> Count the fruits</span>
+                        </div>
+                        <div class="fruit-sequence">
+                            <div class="fruit-item">
+                                <i class="fas fa-apple-alt fruit-icon red"></i>
+                            </div>
+                            <div class="fruit-item">
+                                <i class="fas fa-apple-alt fruit-icon red"></i>
+                            </div>
+                            <div class="fruit-item">
+                                <i class="fas fa-lemon fruit-icon yellow"></i>
+                            </div>
+                            <div class="fruit-item">
+                                <i class="fas fa-apple-alt fruit-icon red"></i>
+                            </div>
+                            <div class="fruit-item">
+                                <i class="fas fa-apple-alt fruit-icon red"></i>
+                            </div>
+                            <div class="fruit-item answer-slot object">
+                                <i class="fas fa-question"></i>
+                            </div>
+                        </div>
+                        <div class="draw-answer">
+                            <p>Draw the missing fruit:</p>
+                            <div class="drawing-box medium"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Memory Challenge -->
+            <div class="memory-challenge">
+                <div class="challenge-header">
+                    <h3><i class="fas fa-brain"></i> Memory Pattern Challenge</h3>
+                    <div class="challenge-info">
+                        <i class="fas fa-clock"></i>
+                        <span>30-second memory test</span>
+                    </div>
+                </div>
+                
+                <div class="memory-game">
+                    <div class="memory-instructions">
+                        <h4>Instructions:</h4>
+                        <ol>
+                            <li>Look at the pattern below for 30 seconds</li>
+                            <li>Cover it with your hand or a paper</li>
+                            <li>Draw the pattern from memory</li>
+                            <li>Check how accurate you were!</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="memory-pattern">
+                        <div class="pattern-to-remember">
+                            <div class="mem-item star"></div>
+                            <div class="mem-item circle"></div>
+                            <div class="mem-item star"></div>
+                            <div class="mem-item circle"></div>
+                            <div class="mem-item star"></div>
+                            <div class="mem-item circle"></div>
+                        </div>
+                        <div class="memory-label">MEMORIZE THIS PATTERN</div>
+                    </div>
+                    
+                    <div class="memory-recall">
+                        <div class="recall-area">
+                            <h5>Your Memory Drawing:</h5>
+                            <div class="recall-box"></div>
+                            <div class="recall-instruction">
+                                <i class="fas fa-pencil-alt"></i>
+                                <span>Draw the pattern you remember</span>
+                            </div>
+                        </div>
+                        
+                        <div class="accuracy-check">
+                            <h5>Accuracy Score:</h5>
+                            <div class="accuracy-stars">
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <div class="accuracy-meter">
+                                <div class="meter-bar">
+                                    <div class="meter-fill" style="width: 0%"></div>
+                                </div>
+                                <span class="meter-label">0%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pattern Creation -->
+            <div class="create-pattern">
+                <div class="create-header">
+                    <h3><i class="fas fa-paint-brush"></i> Create Your Own Pattern</h3>
+                    <p class="create-subtitle">Be a pattern designer! Create 2 different patterns below.</p>
+                </div>
+                
+                <div class="creation-area">
+                    <div class="creation-card">
+                        <div class="creation-title">
+                            <h4><i class="fas fa-lightbulb"></i> My Pattern #1</h4>
+                            <span class="creation-hint">Use shapes or colors</span>
+                        </div>
+                        <div class="creation-space">
+                            <div class="creation-grid">
+                                <div class="grid-cell"></div>
+                                <div class="grid-cell"></div>
+                                <div class="grid-cell"></div>
+                                <div class="grid-cell"></div>
+                                <div class="grid-cell"></div>
+                                <div class="grid-cell"></div>
+                            </div>
+                        </div>
+                        <div class="creation-tools">
+                            <div class="tool">
+                                <div class="tool-shape circle red small"></div>
+                                <span>Red Circle</span>
+                            </div>
+                            <div class="tool">
+                                <div class="tool-shape square blue small"></div>
+                                <span>Blue Square</span>
+                            </div>
+                            <div class="tool">
+                                <div class="tool-shape triangle green small"></div>
+                                <span>Green Triangle</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="creation-card">
+                        <div class="creation-title">
+                            <h4><i class="fas fa-star"></i> My Pattern #2</h4>
+                            <span class="creation-hint">Try a different rule</span>
+                        </div>
+                        <div class="creation-space">
+                            <div class="creation-grid">
+                                <div class="grid-cell"></div>
+                                <div class="grid-cell"></div>
+                                <div class="grid-cell"></div>
+                                <div class="grid-cell"></div>
+                                <div class="grid-cell"></div>
+                                <div class="grid-cell"></div>
+                            </div>
+                        </div>
+                        <div class="creation-tools">
+                            <div class="color-tool red"></div>
+                            <div class="color-tool blue"></div>
+                            <div class="color-tool green"></div>
+                            <div class="color-tool yellow"></div>
+                            <div class="color-tool purple"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="creation-tips">
+                    <div class="tip-card">
+                        <i class="fas fa-exchange-alt"></i>
+                        <p><strong>Alternating Pattern:</strong> AB AB AB</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-plus-circle"></i>
+                        <p><strong>Growing Pattern:</strong> A AB ABC</p>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fas fa-retweet"></i>
+                        <p><strong>Repeating Pattern:</strong> AA BB AA BB</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Page Footer -->
+            <div class="page-footer">
+                <div class="footer-content">
+                    <div class="neuro-symbol">
+                        <i class="fas fa-project-diagram"></i>
+                        <span>Neural Pathway Development</span>
+                    </div>
+                    <div class="page-indicator">
+                        <span>Pattern Recognition Game • Page 2 of 3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- PAGE 3 -->
+        <div class="page page-3">
+            <!-- Header -->
+            <div class="game-header">
+                <div class="brand-section">
+                    <div class="brand-logo">
+                        <div class="brain-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="brand-text">
+                            <h1 class="brand-title">BRAINY KIDS</h1>
+                            <p class="brand-subtitle">Neuroscience Games for Young Minds</p>
+                        </div>
+                    </div>
+                    <div class="game-tags">
+                        <span class="game-tag"><i class="fas fa-gamepad"></i> Brain Games</span>
+                        <span class="game-tag"><i class="fas fa-trophy"></i> Achievement</span>
+                        <span class="game-tag"><i class="fas fa-graduation-cap"></i> Learning</span>
+                    </div>
+                </div>
+                
+                <div class="game-title-section">
+                    <h2 class="game-main-title">PATTERN MASTER CERTIFICATION</h2>
+                    <p class="game-description">Celebrate your pattern recognition achievements!</p>
+                </div>
+            </div>
+            
+            <!-- Skills Development -->
+            <div class="skills-development">
+                <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Neuroscience Skills You Developed</h3>
+                
+                <div class="skills-grid">
+                    <div class="skill-card neuro">
+                        <div class="skill-icon">
+                            <i class="fas fa-brain-circuit"></i>
+                        </div>
+                        <div class="skill-content">
+                            <h4>Prefrontal Cortex</h4>
+                            <p>Logical thinking & pattern prediction</p>
+                            <div class="brain-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 85%"></div>
+                                </div>
+                                <span class="progress-text">85% Developed</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card neuro">
+                        <div class="skill-icon">
+                            <i class="fas fa-memory"></i>
+                        </div>
+                        <div class="skill-content">
+                            <h4>Working Memory</h4>
+                            <p>Holding patterns in mind</p>
+                            <div class="brain-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 75%"></div>
+                                </div>
+                                <span class="progress-text">75% Developed</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card neuro">
+                        <div class="skill-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="skill-content">
+                            <h4>Visual Processing</h4>
+                            <p>Recognizing shapes & sequences</p>
+                            <div class="brain-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 90%"></div>
+                                </div>
+                                <span class="progress-text">90% Developed</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card neuro">
+                        <div class="skill-icon">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <div class="skill-content">
+                            <h4>Problem Solving</h4>
+                            <p>Figuring out pattern rules</p>
+                            <div class="brain-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 80%"></div>
+                                </div>
+                                <span class="progress-text">80% Developed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Challenge a Friend -->
+            <div class="friend-challenge">
+                <div class="challenge-header">
+                    <h3><i class="fas fa-user-friends"></i> Challenge Your Friends!</h3>
+                    <p class="challenge-subtitle">Create patterns and challenge others to solve them</p>
+                </div>
+                
+                <div class="challenge-cards">
+                    <div class="challenge-card">
+                        <div class="challenge-title">
+                            <i class="fas fa-clock"></i>
+                            <h4>Speed Challenge</h4>
+                        </div>
+                        <div class="challenge-content">
+                            <p>How quickly can you solve 5 patterns?</p>
+                            <div class="timer-display">
+                                <div class="timer-circle">
+                                    <span class="timer-text">00:00</span>
+                                </div>
+                            </div>
+                            <div class="challenge-instruction">
+                                <i class="fas fa-play-circle"></i>
+                                <span>Start timer when ready!</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="challenge-card">
+                        <div class="challenge-title">
+                            <i class="fas fa-trophy"></i>
+                            <h4>Pattern Tournament</h4>
+                        </div>
+                        <div class="challenge-content">
+                            <p>Score tracking for 4 players:</p>
+                            <div class="tournament-scores">
+                                <div class="player-score">
+                                    <span class="player-name">Player 1</span>
+                                    <div class="score-dots">
+                                        <span class="score-dot filled"></span>
+                                        <span class="score-dot filled"></span>
+                                        <span class="score-dot"></span>
+                                        <span class="score-dot"></span>
+                                        <span class="score-dot"></span>
+                                    </div>
+                                </div>
+                                <div class="player-score">
+                                    <span class="player-name">Player 2</span>
+                                    <div class="score-dots">
+                                        <span class="score-dot filled"></span>
+                                        <span class="score-dot"></span>
+                                        <span class="score-dot"></span>
+                                        <span class="score-dot"></span>
+                                        <span class="score-dot"></span>
+                                    </div>
+                                </div>
+                                <div class="player-score">
+                                    <span class="player-name">Player 3</span>
+                                    <div class="score-dots">
+                                        <span class="score-dot filled"></span>
+                                        <span class="score-dot filled"></span>
+                                        <span class="score-dot filled"></span>
+                                        <span class="score-dot"></span>
+                                        <span class="score-dot"></span>
+                                    </div>
+                                </div>
+                                <div class="player-score">
+                                    <span class="player-name">Player 4</span>
+                                    <div class="score-dots">
+                                        <span class="score-dot"></span>
+                                        <span class="score-dot"></span>
+                                        <span class="score-dot"></span>
+                                        <span class="score-dot"></span>
+                                        <span class="score-dot"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Certificate of Achievement -->
+            <div class="achievement-certificate">
+                <div class="certificate-border">
+                    <div class="certificate-header">
+                        <div class="certificate-logo">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="certificate-title">
+                            <h2>CERTIFICATE OF ACHIEVEMENT</h2>
+                            <p class="certificate-subtitle">Pattern Recognition Master</p>
+                        </div>
+                    </div>
+                    
+                    <div class="certificate-body">
+                        <div class="achievement-text">
+                            <p class="congratulation">
+                                This certifies that
+                            </p>
+                            <div class="name-field">
+                                <div class="name-line">___________________________________</div>
+                                <span class="name-label">Pattern Explorer's Name</span>
+                            </div>
+                            
+                            <p class="achievement-description">
+                                has successfully completed the Brainy Kids<br>
+                                <strong>Pattern Power Challenge</strong><br>
+                                demonstrating exceptional pattern recognition skills<br>
+                                and advanced logical thinking abilities.
+                            </p>
+                        </div>
+                        
+                        <div class="achievement-details">
+                            <div class="detail-column">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <div>
+                                        <span class="detail-label">Date Completed</span>
+                                        <div class="detail-line">___________________</div>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-star"></i>
+                                    <div>
+                                        <span class="detail-label">Skill Level Achieved</span>
+                                        <div class="stars-large">★★★★★</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-column">
+                                <div class="detail-item">
+                                    <i class="fas fa-brain"></i>
+                                    <div>
+                                        <span class="detail-label">Brain Power Score</span>
+                                        <div class="score-display">95/100</div>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-award"></i>
+                                    <div>
+                                        <span class="detail-label">Pattern Master Title</span>
+                                        <div class="title-display">EXPERT LEVEL</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="certificate-footer">
+                        <div class="signature-section">
+                            <div class="signature-line">
+                                <span class="signature-label">Parent/Teacher Signature</span>
+                                <div class="signature-space"></div>
+                            </div>
+                            <div class="seal">
+                                <div class="seal-circle">
+                                    <i class="fas fa-brain seal-icon"></i>
+                                </div>
+                                <span class="seal-text">Official Seal</span>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-stamp">
+                            <i class="fas fa-certificate"></i>
+                            <span class="stamp-text">BRAINY KIDS OFFICIAL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Final Brain Facts -->
+            <div class="final-facts">
+                <div class="fact-card">
+                    <h4><i class="fas fa-microscope"></i> Neuroscience Fact</h4>
+                    <p>Pattern recognition activities strengthen <strong>neural pathways</strong> between the visual cortex and prefrontal cortex, improving both visual processing and logical thinking skills simultaneously!</p>
+                </div>
+            </div>
+            
+            <!-- Page Footer -->
+            <div class="page-footer">
+                <div class="footer-content">
+                    <div class="quality-badge">
+                        <i class="fas fa-print"></i>
+                        <span>300 DPI A4 Print Quality</span>
+                    </div>
+                    <div class="copyright">
+                        <i class="far fa-copyright"></i>
+                        <span>Brainy Kids Neuroscience Games • Educational Resource</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="pattern-script.js"></script>
+</body>
+</html>
